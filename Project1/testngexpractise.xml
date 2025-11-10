@@ -1,0 +1,12 @@
+
+<suite name="Suite">
+  <test thread-count="5" name="Smoke Test">
+    <classes>
+      <class name="com.tests.TestPimPage"/>
+     <methods>
+     <include name="addEmployeeThenVerify"/>
+     
+     </methods>
+    </classes>
+  </test> <!-- Smoke Test -->
+</suite> <!-- Suite -->
